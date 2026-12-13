@@ -1,0 +1,14 @@
+
+node_modules/
+dist/
+build/
+release/
+out/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+resources/models/
+resources/voice-test/
+.eslintcache
